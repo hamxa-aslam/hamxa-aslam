@@ -87,7 +87,9 @@
 
 ### Contribution Snake
 
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/hamxa-aslam/hamxa-aslam/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation">
+</div>
 
 ---
 
